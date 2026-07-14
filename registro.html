@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Materialize -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+
+    <!-- Fuente -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Registro - Antojados</title>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav class="brown darken-3">
+    <div class="nav-wrapper container">
+        <a href="index.html" class="brand-logo">Antojados</a>
+        <ul class="right hide-on-med-and-down">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="sobre.html">Sobre Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- FORM -->
+<div class="container section">
+    <div class="row">
+        <div class="col s12 m6 offset-m3">
+
+            <div class="card">
+                <div class="card-content">
+                    <span class="card-title center">Registro</span>
+
+                    <form id="registerForm">
+
+                        <div class="input-field">
+                            <input type="text" required>
+                            <label>Nombre completo</label>
+                        </div>
+
+                        <div class="input-field">
+                            <input type="email" required>
+                            <label>Correo electrónico</label>
+                        </div>
+
+                        <div class="input-field">
+                            <input type="password" required>
+                            <label>Contraseña</label>
+                        </div>
+
+                        <div class="center">
+                            <button class="btn brown lighten-1" type="submit">
+                                Registrarse
+                            </button>
+                        </div>
+
+                    </form>
+
+                    <p class="center">
+                        ¿Ya tienes cuenta?
+                        <a href="login.html">Inicia sesión</a>
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<footer class="page-footer brown darken-4 center">
+    © 2026 Antojados
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+<script>
+document.getElementById('registerForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    M.toast({html: 'Registro exitoso 🎉'});
+    window.location.href = 'login.html';
+});
+</script>
+</body>
+</html>

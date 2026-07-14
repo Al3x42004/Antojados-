@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Materialize -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Antojados - Productos</title>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="brown darken-3">
+    <div class="container">
+        <a href="index.html" class="brand-logo">Antojados</a>
+
+        <ul class="right hide-on-med-and-down">
+            <li><a href="index.html">Inicio</a></li>
+            <li class="active"><a href="productos.html">Productos</a></li>
+            <li><a href="sobre.html">Sobre Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="registro.html">Regístrate</a></li>
+            <li><a href="carrito.html">🛒</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- TITULO -->
+<section class="container section center">
+    <h3>Nuestros Productos</h3>
+    <p>Descubre lo mejor de Antojados 🍴</p>
+</section>
+
+<!-- PRODUCTOS -->
+<section class="container">
+    <div class="row">
+
+        <!-- Pancerottis -->
+        <div class="col s12 m6 l3">
+            <div class="card hoverable">
+                <div class="card-image">
+                    <img src="./img/pancerottis.jpg">
+                </div>
+                <div class="card-content center">
+                    <span class="card-title">Pancerottis</span>
+                    <p>Crujientes y deliciosos</p>
+                    <h6>$4.500</h6>
+                </div>
+                <div class="card-action center">
+                    <a class="btn brown lighten-1" onclick="agregarCarrito('Pancerottis', 4500)">Agregar</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gelatinas -->
+        <div class="col s12 m6 l3">
+            <div class="card hoverable">
+                <div class="card-image">
+                    <img src="./img/gelatina.jpg">
+                </div>
+                <div class="card-content center">
+                    <span class="card-title">Gelatinas</span>
+                    <p>Dulces y refrescantes</p>
+                    <h6>$2.500</h6>
+                </div>
+                <div class="card-action center">
+                    <a class="btn brown lighten-1" onclick="agregarCarrito('Gelatinas', 2500)">Agregar</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Jugos -->
+        <div class="col s12 m6 l3">
+            <div class="card hoverable">
+                <div class="card-image">
+                    <img src="./img/jugosNaturales.jpg">
+                </div>
+                <div class="card-content center">
+                    <span class="card-title">Jugos</span>
+                    <p>100% naturales</p>
+                    <h6>$5.000</h6>
+                </div>
+                <div class="card-action center">
+                    <a class="btn brown lighten-1" onclick="agregarCarrito('Jugos', 5000)">Agregar</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gaseosas -->
+        <div class="col s12 m6 l3">
+            <div class="card hoverable">
+                <div class="card-image">
+                    <img src="./img/gaseosa.jpg">
+                </div>
+                <div class="card-content center">
+                    <span class="card-title">Gaseosas</span>
+                    <p>Perfectas para acompañar</p>
+                    <h6>$3.000</h6>
+                </div>
+                <div class="card-action center">
+                    <a class="btn brown lighten-1" onclick="agregarCarrito('Gaseosas', 3000)">Agregar</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="page-footer brown darken-4">
+    <div class="container center">
+        © 2026 Antojados - Todos los derechos reservados
+    </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+<script>
+let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+
+function agregarCarrito(nombre, precio) {
+    carrito.push({nombre, precio});
+    localStorage.setItem("carrito", JSON.stringify(carrito));
+
+    M.toast({html: nombre + ' agregado 🛒'});
+}
+</script>
+</body>
+</html>

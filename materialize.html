@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Materialize -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+
+    <!-- Fuente -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <!-- ICONOS (CORREGIDO) -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Antojados</title>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav class="brown darken-3">
+    <div class="nav-wrapper container">
+        <a href="index.html" class="brand-logo">Antojados</a>
+
+        <ul class="right hide-on-med-and-down">
+            <li class="active"><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="sobre.html">Sobre Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="registro.html">Registro</a></li>
+            <li><a href="carrito.html">🛒</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="container center">
+        <h1>El sabor que alegra tu día</h1>
+        <p>Pancerottis, jugos naturales y más… hechos con amor 💛</p>
+        <a href="productos.html" class="btn-large brown lighten-1 waves-effect">Ver Menú</a>
+    </div>
+</section>
+
+<!-- PRODUCTOS -->
+<section class="container section">
+    <h4 class="center">Nuestros Productos</h4>
+
+    <div class="row">
+
+        <div class="col s12 m4">
+            <div class="card hoverable">
+                <div class="card-image">
+                    <img src="./img/pancerottis.jpg">
+                </div>
+                <div class="card-content center">
+                    <span class="card-title">Pancerottis</span>
+                    <p>Crujientes y llenos de sabor</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col s12 m4">
+            <div class="card hoverable">
+                <div class="card-image">
+                    <img src="./img/jugosNaturales.jpg">
+                </div>
+                <div class="card-content center">
+                    <span class="card-title">Jugos Naturales</span>
+                    <p>Refrescantes y saludables</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col s12 m4">
+            <div class="card hoverable">
+                <div class="card-image">
+                    <img src="./img/gelatina.jpg">
+                </div>
+                <div class="card-content center">
+                    <span class="card-title">Gelatinas</span>
+                    <p>Dulces momentos para ti</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sobre center">
+    <div class="container">
+        <h4>Sobre Nosotros</h4>
+
+        <p>
+        En Antojados creemos que cada bocado es más que comida: es una experiencia.
+        </p>
+
+        <p>
+        Nos apasiona ofrecer productos frescos, deliciosos y preparados con dedicación.
+        </p>
+
+        <p>
+        Más que un negocio, somos un espacio donde los antojos se convierten en felicidad.
+        </p>
+    </div>
+</section>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/573208826678" target="_blank" class="btn-floating btn-large green whatsapp">
+    <i class="material-icons">chat</i>
+</a>
+
+<!-- FOOTER -->
+<footer class="page-footer brown darken-4">
+    <div class="container center">
+        © 2026 Antojados - Todos los derechos reservados
+    </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+<li>
+<a href="carrito.html">
+🛒 <span id="contador"></span>
+</a>
+</li>
+
+<script>
+let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+document.getElementById("contador").innerText = carrito.length;
+</script>
+</body>
+</html>
